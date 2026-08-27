@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f5f6f8; color: #202124; }
+main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin-bottom: .25rem; }
+.subtitle { margin-top: 0; color: #555; }
+.card { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.25rem; margin: 1rem 0; }
+nav { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
+button, a { padding: .55rem .8rem; }
+pre { overflow-x: auto; background: #f0f2f4; padding: .8rem; }

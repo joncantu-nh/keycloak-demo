@@ -1,0 +1,47 @@
+{
+  "realm": "finance-demo",
+  "enabled": true,
+  "displayName": "Finance Keycloak Demo",
+  "registrationAllowed": false,
+  "roles": {
+    "realm": [
+      {"name": "user", "description": "Basic authenticated user"},
+      {"name": "analyst", "description": "Can access analyst resources"},
+      {"name": "admin", "description": "Can access admin resources"}
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "finance-angular",
+      "name": "Finance Angular Learning App",
+      "enabled": true,
+      "publicClient": true,
+      "protocol": "openid-connect",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "redirectUris": ["http://localhost:4200/*"],
+      "webOrigins": ["http://localhost:4200"],
+      "attributes": {"pkce.code.challenge.method": "S256"}
+    }
+  ],
+  "users": [
+    {
+      "username": "jon",
+      "enabled": true,
+      "email": "jon@example.com",
+      "firstName": "Jonathan",
+      "lastName": "Analyst",
+      "credentials": [{"type": "password", "value": "demo", "temporary": false}],
+      "realmRoles": ["user", "analyst"]
+    },
+    {
+      "username": "alice",
+      "enabled": true,
+      "email": "alice@example.com",
+      "firstName": "Alice",
+      "lastName": "Admin",
+      "credentials": [{"type": "password", "value": "demo", "temporary": false}],
+      "realmRoles": ["user", "analyst", "admin"]
+    }
+  ]
+}
